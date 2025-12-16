@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982957044758",
+    "project_id": "agregateur-devenements",
+    "storage_bucket": "agregateur-devenements.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982957044758:android:33817222ed574c6dc53137",
+        "android_client_info": {
+          "package_name": "com.example.monprojet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9sO0fFHey_zOmKRRz5sdV-g-y8-w5IFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
